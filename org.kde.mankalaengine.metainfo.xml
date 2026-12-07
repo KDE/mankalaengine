@@ -30,6 +30,7 @@
   <name xml:lang="sr-ijekavianlatin">MankalaEngine</name>
   <name xml:lang="tr">Mankala İşletkesi</name>
   <name xml:lang="uk">MankalaEngine</name>
+  <name xml:lang="uz">MankalaEngine</name>
   <summary>TUI demos for a game library</summary>
   <summary xml:lang="ar">عروض TUI لمكتبة ألعاب</summary>
   <summary xml:lang="ca">Mostres de TUI per a una biblioteca de jocs</summary>
@@ -56,6 +57,7 @@
   <summary xml:lang="tr">Oyun kitaplığı için metin tabanlı arayüz tanıtımları</summary>
   <summary xml:lang="ug">ئويۇن ئامبىرى ئۈچۈن TUI كۆرگەزمىسى</summary>
   <summary xml:lang="uk">Демонстрації ігрової бібліотеки</summary>
+  <summary xml:lang="uz">Öyin kutubxonasi uçun TUI namoyişlari</summary>
   <description>
     <p>Demonstration games for engine used for verifying rules and creating computerized opponents for Mancala variants.</p>
     <p xml:lang="ar">ألعاب توضيحية للمحرك المستخدم للتحقق من القواعد وإنشاء خصوم محوسبين لمتغيرات لعبة منقلة.</p>
@@ -82,6 +84,7 @@
     <p xml:lang="sr-ijekavianlatin">Demonstracione igre za motor koji služi za provjeru pravila i stvaranje računarskih protivnika za varijante mankale.</p>
     <p xml:lang="tr">Mancala çeşitleri için kuralları doğrulamak ve bilgisayar rakipleri oluşturmak üzere kullanılan işletke için tanıtım oyunları.</p>
     <p xml:lang="uk">Ігри-демонстрації для рушія, які використовують для перевірки правил та створення комп'ютерних суперників для варіантів манкали.</p>
+    <p xml:lang="uz">Mankala turlari uçun qoidalarni tekşiriş va kompyuter raqiblarini yaratişda işlatiladigan mexanizm uçun namoyiş öyinlari.</p>
   </description>
   <url type="homepage">https://invent.kde.org/games/mankalaengine</url>
   <url type="bugtracker">https://bugs.kde.org/enter_bug.cgi?product=Mankalaengine</url>
