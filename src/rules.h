@@ -96,7 +96,7 @@ class MANKALAENGINE_EXPORT Rules {
      *
      * @param player_holes The amount of holes each player controls.
      */
-    Rules(int player_holes);
+    explicit Rules(int player_holes);
 
     /**
      * @brief Class constructor.
