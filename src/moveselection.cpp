@@ -31,11 +31,12 @@ bool _less(int x, int y) { return x < y; }
 // https://stackoverflow.com/questions/20511347/a-good-hash-function-for-a-vector/72073933#72073933
 unsigned int _hash(Player player, const Board& state) {
     unsigned int hash = static_cast<int>(player);
-    for (auto x : state.holes) {
-        x = ((x >> 16) ^ x) * 0x45d9f3b;
-        x = ((x >> 16) ^ x) * 0x45d9f3b;
-        x = (x >> 16) ^ x;
-        hash ^= x + 0x9e3779b9 + (hash << 6) + (hash >> 2);
+    for (const int hole : state.holes) {
+        auto x = static_cast<unsigned int>(hole);
+        x = ((x >> 16U) ^ x) * 0x45d9f3bU;
+        x = ((x >> 16U) ^ x) * 0x45d9f3bU;
+        x = (x >> 16U) ^ x;
+        hash ^= x + 0x9e3779b9U + (hash << 6U) + (hash >> 2U);
     }
     return hash;
 }
@@ -53,7 +54,8 @@ SearchResult _alphaBeta(Player player, const Rules& rules, const Board& state,
 
     SearchResult result;
     const unsigned int hash = _hash(player, state);
-    auto emplace_result = table.emplace(hash, std::make_unique<NodeScore>());
+    const auto emplace_result =
+        table.emplace(hash, std::make_unique<NodeScore>());
     const auto entry = emplace_result.first;
 
     if (!emplace_result.second) { // Emplace failed, entry already exists

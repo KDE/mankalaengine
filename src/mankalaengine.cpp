@@ -39,6 +39,7 @@ bool MankalaEngine::play(Player player, const Rules& rules,
     }
     const int move = _impl->_selectMove(player, rules, state);
 
+    // NOLINTNEXTLINE(misc-static-assert)
     assert(rules.isValidMove(move, player, state) &&
            "Move selection returned an invalid move.");
 
